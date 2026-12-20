@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "394418778896",
+    "project_id": "sri-lanka-travel-companion",
+    "storage_bucket": "sri-lanka-travel-companion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394418778896:android:8d51d33f6db89d931c6b95",
+        "android_client_info": {
+          "package_name": "com.example.sri_lanka_travel_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXo_SOdMOkuKESzIdhSaO_n_90PzGw19M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
